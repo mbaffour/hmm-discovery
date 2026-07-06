@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> **This repository is deprecated and no longer maintained.**
+> It has been superseded by the canonical, actively maintained version:
+> **[mbaffour/hmm-discovery-app](https://github.com/mbaffour/hmm-discovery-app)**.
+> Please use that repository for the latest code, issues, and releases.
+
 # HMM Discovery
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
